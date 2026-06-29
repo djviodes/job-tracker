@@ -1,0 +1,1 @@
+export const SOURCES = ["Cold application", "Referral", "Recruiter outreach", "LinkedIn", "Other"];
